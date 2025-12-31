@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrabberUI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>GrabberUI</h1>
+      <span class="badge">AI Ready</span>
+    </header>
+
+    <div class="controls">
+      <label for="formatSelect">Target Format</label>
+      <select id="formatSelect">
+        <option value="react_tailwind">React + Tailwind</option>
+        <option value="html_css">HTML + CSS</option>
+        <option value="vue_tailwind">Vue + Tailwind</option>
+        <option value="svelte">Svelte</option>
+      </select>
+    </div>
+
+    <div class="action-area">
+      <button id="toggleInspector" class="btn-primary">
+        Activate Inspector
+      </button>
+      <p class="status" id="statusText">Ready to grab.</p>
+    </div>
+
+    <div class="settings">
+      <label class="toggle-row">
+        <span>Include Computed Styles</span>
+        <input type="checkbox" id="includeComputed" checked>
+      </label>
+      <label class="toggle-row">
+        <span>Strip SVG Paths (Save Tokens)</span>
+        <input type="checkbox" id="stripSvgs">
+      </label>
+    </div>
+    
+    <footer>
+      <a href="#" id="resetSettings">Reset Defaults</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
